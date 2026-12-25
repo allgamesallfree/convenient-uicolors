@@ -5,7 +5,7 @@ import UIKit
 extension UIColor {
   
   convenience init(r: Int, g: Int, b: Int, alpha: CGFloat = 1.0) {
-    func intToColorFloat(int: Int) -> CGFloat {
+    func intToColorFloat(_ int: Int) -> CGFloat {
       let divisor: CGFloat = 255
       return CGFloat(int) / divisor
     }

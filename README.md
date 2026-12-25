@@ -5,4 +5,4 @@ Read the article: [Easily define UIColors in Swift](https://blog.maxste.in/p/eas
 
 ## Author
 
-Max Stein | [maxste.in](http://maxste.in) | [Twitter](https://twitter.com/maxsteinapps)
+Max Stein | [maxste.in](https://maxste.in) | [X](https://x.com/maxsteinapps)
